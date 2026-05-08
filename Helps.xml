@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Application>
+
+  <Header>
+    <Version val="11000"/>
+    <WithIsn val="Y"/>
+    <LastIsn val="1"/>
+    <LastIsnFolder val="0"/>
+    <Folders/>
+  </Header>
+
+  <HelpRepository>
+    <HelpScreens>
+      <Help Type="I" id="1" name="修正履歴">
+        <PropertyList model="HELP_INTERNAL">
+          <Text id="19" valUnicode="実務教育出版社様向　新受注システム&#xD;&#xA;&#xD;&#xA;2002/08/01 Ver.1.00 システムリリース&#xD;&#xA;初回納品版&#xD;&#xA;&#xD;&#xA;2002/09/02 Ver.1.01 リリース&#xD;&#xA;"/>
+          <Left id="21"/>
+          <Width id="23" val="400"/>
+          <Height id="24" val="240"/>
+          <Color id="51" val="4"/>
+        </PropertyList>
+      </Help>
+    </HelpScreens>
+  </HelpRepository>
+
+</Application>

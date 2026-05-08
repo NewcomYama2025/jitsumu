@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Application>
+
+  <Header>
+    <Version val="14090.00"/>
+    <WithIsn val="Y"/>
+    <LastIsn val="3"/>
+  </Header>
+
+  <MenusRepository>
+    <Menus>
+      <Menu>
+        <MenuType val="4"/>
+        <ToolNumber val="1"/>
+        <Name val="ﾌﾟﾙﾀﾞｳﾝﾒﾆｭｰ"/>
+        <LastIsn val="7"/>
+        <MenuEntry id="2">
+          <MenuType val="1"/>
+          <Description_U val="ﾌｧｲﾙ(&amp;F)"/>
+          <Right comp="-1"/>
+          <Help comp="-1"/>
+          <Prompt comp="-1"/>
+          <Menu>
+            <MenuType val="1"/>
+            <LastIsn val="7"/>
+            <MenuEntry id="2">
+              <MenuType val="3"/>
+              <Description_U val="ｱﾌﾟﾘｹｰｼｮﾝ･ｵｰﾌﾟﾝ(&amp;O)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="23"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="3">
+              <MenuType val="3"/>
+              <Description_U val="ｱﾌﾟﾘｹｰｼｮﾝｸﾛｰｽﾞ(&amp;C)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="24"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="4">
+              <MenuType val="5"/>
+            </MenuEntry>
+            <MenuEntry id="5">
+              <MenuType val="3"/>
+              <Description_U val="ﾌﾟﾘﾝﾀの設定(&amp;S)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="162"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="6">
+              <MenuType val="5"/>
+            </MenuEntry>
+            <MenuEntry id="7">
+              <MenuType val="3"/>
+              <Description_U val="終了(&amp;X)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="28"/>
+              </Event>
+            </MenuEntry>
+          </Menu>
+        </MenuEntry>
+        <MenuEntry id="4">
+          <MenuType val="1"/>
+          <Description_U val="編集(&amp;E)"/>
+          <Right comp="-1"/>
+          <Help comp="-1"/>
+          <Prompt comp="-1"/>
+          <Menu>
+            <MenuType val="1"/>
+            <LastIsn val="11"/>
+            <MenuEntry id="2">
+              <MenuType val="3"/>
+              <Description_U val="ｷｬﾝｾﾙ(&amp;A)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="33"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="3">
+              <MenuType val="3"/>
+              <Description_U val="変更取消(&amp;U)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="180"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="4">
+              <MenuType val="5"/>
+            </MenuEntry>
+            <MenuEntry id="5">
+              <MenuType val="3"/>
+              <Description_U val="切り取り(&amp;T)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="11"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="6">
+              <MenuType val="3"/>
+              <Description_U val="ｺﾋﾟｰ(&amp;C)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="239"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="7">
+              <MenuType val="3"/>
+              <Description_U val="貼り付け(&amp;P)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="240"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="8">
+              <MenuType val="5"/>
+            </MenuEntry>
+            <MenuEntry id="9">
+              <MenuType val="3"/>
+              <Description_U val="すべて選択(&amp;E)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="286"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="10">
+              <MenuType val="3"/>
+              <Description_U val="ｽﾞｰﾑ(&amp;Z)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="34"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="11">
+              <MenuType val="3"/>
+              <Description_U val="広域表示(&amp;W)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="35"/>
+              </Event>
+            </MenuEntry>
+          </Menu>
+        </MenuEntry>
+        <MenuEntry id="3">
+          <MenuType val="1"/>
+          <Description_U val="ｵﾌﾟｼｮﾝ(&amp;O)"/>
+          <Right comp="-1"/>
+          <Help comp="-1"/>
+          <Prompt comp="-1"/>
+          <Menu>
+            <MenuType val="1"/>
+            <LastIsn val="11"/>
+            <MenuEntry id="2">
+              <MenuType val="3"/>
+              <Description_U val="位置付(&amp;L)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="122"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="3">
+              <MenuType val="3"/>
+              <Description_U val="位置付／次候補(&amp;N)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="165"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="4">
+              <MenuType val="3"/>
+              <Description_U val="範囲(&amp;R)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="123"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="5">
+              <MenuType val="3"/>
+              <Description_U val="ｲﾝﾃﾞｯｸｽ(&amp;V)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="124"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="6">
+              <MenuType val="3"/>
+              <Description_U val="ｿｰﾄ(&amp;T)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="125"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="7">
+              <MenuType val="3"/>
+              <Description_U val="入出力ﾌｧｲﾙ(&amp;F)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="126"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="8">
+              <MenuType val="3"/>
+              <Description_U val="ﾃﾞｰﾀ出力(&amp;P)"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="160"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="9">
+              <MenuType val="5"/>
+            </MenuEntry>
+            <MenuEntry id="10">
+              <MenuType val="3"/>
+              <Description_U val="ﾃｰﾌﾞﾙ先頭"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="72"/>
+              </Event>
+            </MenuEntry>
+            <MenuEntry id="11">
+              <MenuType val="3"/>
+              <Description_U val="ﾃｰﾌﾞﾙ末尾"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Event>
+                <EventType val="I"/>
+                <InternalEventID val="73"/>
+              </Event>
+            </MenuEntry>
+          </Menu>
+        </MenuEntry>
+        <MenuEntry id="5">
+          <MenuType val="2"/>
+          <Description_U val="ﾛｸﾞｲﾝ"/>
+          <Right comp="-1"/>
+          <Help comp="-1"/>
+          <Prompt comp="-1"/>
+          <Program ObjIsn="466" comp="-1" obj="466"/>
+          <SourceContext val="67"/>
+        </MenuEntry>
+        <MenuEntry id="7">
+          <MenuType val="1"/>
+          <Description_U val="ﾌﾟﾛｸﾞﾗﾑﾊﾞｰｼﾞｮﾝ"/>
+          <Right comp="-1"/>
+          <Help comp="-1"/>
+          <Prompt comp="-1"/>
+          <Menu>
+            <MenuType val="1"/>
+            <LastIsn val="3"/>
+            <MenuEntry id="2">
+              <MenuType val="1"/>
+              <Description_U val="20260417_1  Ver5.00 xpa4.9"/>
+              <Right comp="-1"/>
+              <Help comp="-1"/>
+              <Prompt comp="-1"/>
+              <Menu>
+                <MenuType val="1"/>
+                <LastIsn val="1"/>
+              </Menu>
+            </MenuEntry>
+          </Menu>
+        </MenuEntry>
+      </Menu>
+      <Menu>
+        <ToolNumber val="2"/>
+        <Name val="ﾎﾟｯﾌﾟｱｯﾌﾟﾒﾆｭｰ"/>
+        <LastIsn val="1"/>
+      </Menu>
+    </Menus>
+  </MenusRepository>
+
+</Application>

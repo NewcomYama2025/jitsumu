@@ -1,0 +1,445 @@
+ <Application>
+ 
+<Header>
+
+  <Version val="14090.00"/>
+
+  <WithIsn val="Y"/>
+
+  <Exe comp="-1"/>
+
+  <LastIsn val="589"/>
+
+  <LastIsnFolder val="1"/>
+
+  <Folders>
+    <Folder id="1">
+      <Name val="旧在庫管理"/>
+    </Folder>
+  </Folders>
+
+</Header>
+
+<DataRepositoryProperties/>
+ <DataSourceRepository>
+  <DataObjects>
+ 
+<DataObject PhysicalName="MUSER" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="202" name="MUSER_ﾕｰｻﾞ管理" offset="326" length="15679"/> 
+<DataObject PhysicalName="DLGIN" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="203" name="DLGIN_ﾛｸﾞｲﾝ管理" offset="16006" length="7089"/> 
+<DataObject PhysicalName="MMENU" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="204" name="MMENU_ﾒﾆｭｰ管理" offset="23096" length="11703"/> 
+<DataObject PhysicalName="DBATCH" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="4" name="DBATCH_ﾊﾞｯﾁ管理" offset="34800" length="18921"/> 
+<DataObject PhysicalName="DBATLG" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="5" name="DBATLG_ﾊﾞｯﾁﾛｸﾞ" offset="53722" length="8435"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="514" offset="62158" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="7" offset="62565" length="340"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="8" offset="62906" length="340"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="9" offset="63247" length="340"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="10" name="&lt;1> ===== マスタ ===== 10～39" offset="63588" length="385"/> 
+<DataObject PhysicalName="jodtdf" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="11" name="都道府県マスタ|jodtdf" offset="63974" length="9090"/> 
+<DataObject PhysicalName="jodskg" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="12" name="市区郡マスタ|jodskg" offset="73065" length="13111"/> 
+<DataObject PhysicalName="jodsgt" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="13" name="佐川急便営業店マスタ|jodsgt" offset="86177" length="7903"/> 
+<DataObject PhysicalName="jodcom" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="14" name="会社マスタ|jodcom" offset="94081" length="24555"/> 
+<DataObject PhysicalName="jodemp" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="15" name="社員マスタ|jodemp" offset="118637" length="9284"/> 
+<DataObject PhysicalName="jodtok" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="16" name="得意先マスタ|jodtok" offset="127922" length="24673"/> 
+<DataObject PhysicalName="jodtel" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="17" name="電話番号管理マスタ|jodtel" offset="152596" length="10310"/> 
+<DataObject PhysicalName="jodtnt" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="18" name="担当者マスタ|jodtnt" offset="162907" length="12828"/> 
+<DataObject PhysicalName="jodcal" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="19" name="年間予定マスタ|jodcal" offset="175736" length="8689"/> 
+<DataObject PhysicalName="jodyak" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="20" name="所属役職マスタ|jodyak" offset="184426" length="8094"/> 
+<DataObject PhysicalName="jodgds" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="21" name="商品マスタ|jodgds" offset="192521" length="56718"/> 
+<DataObject PhysicalName="jodhzt" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="22" name="商品在庫・単価マスタ|jodhzt" offset="249240" length="13888"/> 
+<DataObject PhysicalName="jodcrt" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="23" name="特約代理店契約マスタ|jodcrt" offset="263129" length="11077"/> 
+<DataObject PhysicalName="jodect" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="24" name="特約代理店例外定義マスタ|jodect" offset="274207" length="10052"/> 
+<DataObject PhysicalName="jodgdc" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="25" name="▲商品管理マスタ|jodgdc" offset="284260" length="8674"/> 
+<DataObject PhysicalName="jodcdc" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="26" name="コード管理マスタ|jodcdc" offset="292935" length="9243"/> 
+<DataObject PhysicalName="jodcdi" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="27" name="コード情報マスタ|jodcdi" offset="302179" length="12052"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="28" offset="314232" length="341"/> 
+<DataObject PhysicalName="jodgsb" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="29" name="商品サブマスタ|jodgsb" offset="314574" length="8782"/> 
+<DataObject PhysicalName="jodtos" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="30" name="◆得意先サブマスタ|jodtos" offset="323357" length="9595"/> 
+<DataObject PhysicalName="jodybn" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="31" name="■郵便番号マスタ|jodybn" offset="332953" length="27415"/> 
+<DataObject PhysicalName="jodsik" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="32" name="■手動請求書作成管理|jodsik" offset="360369" length="12544"/> 
+<DataObject PhysicalName="jodcls" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="33" name="■クラス別梱包内訳|jodcls" offset="372914" length="19626"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="34" offset="392541" length="341"/> 
+<DataObject PhysicalName="jodzei" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="35" name="■消費税率マスタ|jodzei" offset="392883" length="7608"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="36" offset="400492" length="341"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="37" offset="400834" length="341"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="38" offset="401176" length="341"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="39" offset="401518" length="341"/> 
+<DataObject PhysicalName="&lt;2>_=====_トラン_=====_40～54" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="40" name="&lt;2> ===== トラン ===== 40～54" offset="401860" length="437"/> 
+<DataObject PhysicalName="jodjum" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="41" name="受注明細|jodjum" offset="402298" length="99314"/> 
+<DataObject PhysicalName="jodsei" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="42" name="請求書関係テーブル|jodsei" offset="501613" length="18466"/> 
+<DataObject PhysicalName="jodsam" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="43" name="採点明細|jodsam" offset="520080" length="45373"/> 
+<DataObject PhysicalName="jodnym" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="44" name="入金明細|jodnym" offset="565454" length="34178"/> 
+<DataObject PhysicalName="jodeig" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="45" name="営業データ|jodeig" offset="599633" length="40021"/> 
+<DataObject PhysicalName="jodjus" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="46" name="受注伝票No採番テーブル|jodjus" offset="639655" length="9014"/> 
+<DataObject PhysicalName="joddou" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="47" name="同送番号採番テーブル|joddou" offset="648670" length="7440"/> 
+<DataObject PhysicalName="jodsno" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="48" name="採点受付No管理テーブル|jodsno" offset="656111" length="8354"/> 
+<DataObject PhysicalName="jodhno" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="49" name="発送依頼No管理テーブル|jodhno" offset="664466" length="10409"/> 
+<DataObject PhysicalName="jodegs" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="245" name="営業サブデータ|jodegs" offset="674876" length="36308"/> 
+<DataObject PhysicalName="jodgjh" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="246" name="学校情報テーブル|jodgjh" offset="711185" length="18340"/> 
+<DataObject PhysicalName="jodghr" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="247" name="学校訪問履歴テーブル|jodghr" offset="729526" length="10399"/> 
+<DataObject PhysicalName="jodssi" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="248" name="再請求書管理テーブル|jodssi" offset="739926" length="18471"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="249" offset="758398" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="250" name="&lt;3> ==情報関連==" offset="758805" length="437"/> 
+<DataObject PhysicalName="jodgat" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="251" name="学校特性マスタ|jodgat" offset="759243" length="25842"/> 
+<DataObject PhysicalName="jodsgp" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="252" name="▲SG商品マスタ|jodsgp" offset="785086" length="9938"/> 
+<DataObject PhysicalName="joddty" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="253" name="▲大短役職マスタ|joddty" offset="795025" length="7738"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="254" offset="802764" length="406"/> 
+<DataObject PhysicalName="joddcj" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="319" name="DM学校抽出条件定義ﾌｧｲﾙ(PRE)" offset="803171" length="41372"/> 
+<DataObject PhysicalName="jodacj" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="320" name="DM宛名抽出条件定義ﾌｧｲﾙ(PRE)" offset="844544" length="42512"/> 
+<DataObject PhysicalName="jodasf" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="321" name="▲DM宛名指定ﾌｧｲﾙ|jodasf" offset="887057" length="10464"/> 
+<DataObject PhysicalName="jodprf" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="265" name="DM印刷ﾌｫｰﾑ定義ﾌｧｲﾙ|jodprf" offset="897522" length="15633"/> 
+<DataObject PhysicalName="jodcsv" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="266" name="▲DMCSV出力順定義ﾌｧｲﾙ|jodcsv" offset="913156" length="9669"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="267" offset="922826" length="406"/> 
+<DataObject PhysicalName="jodcjm" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="268" name="▲DMコード情報マスタ|jodcjm" offset="923233" length="13103"/> 
+<DataObject PhysicalName="jodsgm" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="269" name="DM商品群コードマスタ|jodsgm" offset="936337" length="6751"/> 
+<DataObject PhysicalName="joddmf" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="270" name="▲DM不要校マスタ|joddmf" offset="943089" length="6157"/> 
+<DataObject PhysicalName="jodmok" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="271" name="期目標データ|jodmok" offset="949247" length="15791"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="350" offset="965039" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="565" offset="965446" length="406"/> 
+<DataObject PhysicalName="代理店マスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="352" name="代理店マスタ" offset="965853" length="10699"/> 
+<DataObject PhysicalName="商品マスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="353" name="▲商品マスタ" offset="976553" length="10753"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="566" offset="987307" length="421"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="567" offset="987729" length="421"/> 
+<DataObject PhysicalName="学校マスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="356" name="学校マスタ" offset="988151" length="28529"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="357" offset="1016681" length="450"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="358" offset="1017132" length="450"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="359" offset="1017583" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="316" offset="1018067" length="450"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="317" offset="1018518" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="318" offset="1019002" length="483"/> 
+<DataObject PhysicalName="県名" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="322" name="県名" offset="1019486" length="2534"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="323" offset="1022021" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="324" offset="1022505" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="328" offset="1022989" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="329" offset="1023473" length="483"/> 
+<DataObject PhysicalName="関係状況" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="330" name="■関係状況" offset="1023957" length="50507"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="331" offset="1074465" length="483"/> 
+<DataObject PhysicalName="採点データ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="334" name="■採点データ" offset="1074949" length="27133"/> 
+<DataObject PhysicalName="入金データ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="335" name="■入金データ" offset="1102083" length="27588"/> 
+<DataObject PhysicalName="佐川急便営業店マスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="336" name="佐川急便営業店マスタ" offset="1129672" length="2930"/> 
+<DataObject PhysicalName="DMコードマスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="337" name="DMコードマスタ" offset="1132603" length="2371"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="338" offset="1134975" length="452"/> 
+<DataObject PhysicalName="商品マスタ" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="339" name="商品マスタNEW(項目追加)" offset="1135428" length="54341"/> 
+<DataObject PhysicalName="訪問履歴" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="333" name="学校訪問履歴" offset="1189770" length="5976"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="360" offset="1195747" length="483"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="361" offset="1196231" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="362" offset="1196638" length="406"/> 
+<DataObject PhysicalName="joddcj2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="363" name="DM学校抽出条件定義ﾌｧｲﾙ(NEW)" offset="1197045" length="41217"/> 
+<DataObject PhysicalName="jodacj2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="364" name="DM宛名抽出条件定義ﾌｧｲﾙ(NEW)" offset="1238263" length="45997"/> 
+<DataObject PhysicalName="wjoddcj2" Resident="N" UniqueISNConvState="12" data_source="Work" id="365" name="DM学校抽出条件定義ﾜｰｸ(NEW)" offset="1284261" length="40584"/> 
+<DataObject PhysicalName="wjodacj2" Resident="N" UniqueISNConvState="12" data_source="Work" id="366" name="DM宛名抽出条件定義ﾜｰｸ(NEW)" offset="1324846" length="44667"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="367" offset="1369514" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="368" offset="1369921" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="369" offset="1370328" length="406"/> 
+<DataObject PhysicalName="Wjodgck2" Resident="N" UniqueISNConvState="12" data_source="Work" id="450" name="DM学校抽出管理ﾜｰｸ2(★)" offset="1370735" length="37450"/> 
+<DataObject PhysicalName="Wjodgcw2" Resident="N" UniqueISNConvState="12" data_source="Work" id="452" name="DM学校抽出ﾜｰｸ2" offset="1408186" length="17766"/> 
+<DataObject PhysicalName="Wjodatt2" Resident="N" UniqueISNConvState="12" data_source="Work" id="475" name="DM宛名抽出ﾜｰｸ2" offset="1425953" length="13139"/> 
+<DataObject PhysicalName="Wkigock" Resident="N" UniqueISNConvState="12" data_source="Work" id="451" name="DM記号使用ﾁｪｯｸﾜｰｸ" offset="1439093" length="9865"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="476" offset="1448959" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="477" offset="1449366" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="478" offset="1449773" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="479" offset="1450180" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="480" offset="1450587" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="481" offset="1450994" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="482" offset="1451401" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="483" offset="1451808" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="484" offset="1452215" length="406"/> 
+<DataObject PhysicalName="=== 2020機能追加 ｺﾝﾊﾞｰﾄ用 ===" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="495" name="=== 2020機能追加 ｺﾝﾊﾞｰﾄ用 ===" offset="1452622" length="522"/> 
+<DataObject PhysicalName="jodtok2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="485" name="OLD_得意先マスタ|jodtok" offset="1453145" length="22509"/> 
+<DataObject PhysicalName="jodcls2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="486" name="OLD_■クラス別梱包内訳|jodcls" offset="1475655" length="16346"/> 
+<DataObject PhysicalName="jodhzt2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="487" name="OLD_商品在庫・単価マスタ|jodhzt" offset="1492002" length="11157"/> 
+<DataObject PhysicalName="jodjum2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="488" name="OLD_受注明細|jodjum" offset="1503160" length="90878"/> 
+<DataObject PhysicalName="jodghr2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="489" name="OLD_学校訪問履歴テーブル|jodghr" offset="1594039" length="9693"/> 
+<DataObject PhysicalName="jodgsb2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="490" name="OLD_商品サブマスタ|jodgsb" offset="1603733" length="8134"/> 
+<DataObject PhysicalName="jodcom2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="491" name="OLD_会社マスタ|jodcom" offset="1611868" length="23734"/> 
+<DataObject PhysicalName="jodtok3" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="492" name="OLD2_得意先マスタ|jodtok" offset="1635603" length="22767"/> 
+<DataObject PhysicalName="jodsam2" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="493" name="OLD_採点明細|jodsam" offset="1658371" length="46028"/> 
+<DataObject PhysicalName="jodtok4" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="494" name="OLD3_得意先マスタ|jodtok" offset="1704400" length="23739"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="497" offset="1728140" length="409"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="568" offset="1728550" length="379"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="498" offset="1728930" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="499" offset="1729337" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="500" offset="1729744" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="501" offset="1730151" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="502" offset="1730558" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="503" offset="1730965" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="504" offset="1731372" length="406"/> 
+<DataObject PhysicalName="&lt;5>_==ワーク(マスタ)==" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="332" name="&lt;5> ==ワーク(マスタ)== 140～" offset="1731779" length="435"/> 
+<DataObject PhysicalName="Wjodtdfzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="51" name="W_都道府県マスタZOOM" offset="1732215" length="2244"/> 
+<DataObject PhysicalName="Wjodtdf_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="52" name="W_都道府県マスタ編集" offset="1734460" length="2244"/> 
+<DataObject PhysicalName="Wjodskgzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="53" name="W_市区郡マスタZOOM" offset="1736705" length="2844"/> 
+<DataObject PhysicalName="Wjodskg_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="54" name="W_市区郡マスタ編集" offset="1739550" length="3133"/> 
+<DataObject PhysicalName="Wjodzei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="55" name="W_税率マスタ編集" offset="1742684" length="2993"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="56" offset="1745678" length="341"/> 
+<DataObject PhysicalName="Wjodsgtzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="57" name="W_佐川急便営業店マスタZOOM" offset="1746020" length="2247"/> 
+<DataObject PhysicalName="Wjodsgt_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="58" name="W_佐川急便営業店マスタ編集" offset="1748268" length="2247"/> 
+<DataObject PhysicalName="Wjodcomzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="59" name="W_会社マスタZOOM" offset="1750516" length="2226"/> 
+<DataObject PhysicalName="Wjodempzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="60" name="W_社員マスタZOOM" offset="1752743" length="2837"/> 
+<DataObject PhysicalName="Wjodemp_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="61" name="W_社員マスタ編集" offset="1755581" length="2837"/> 
+<DataObject PhysicalName="Wjodtokzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="62" name="W_得意先マスタZOOM" offset="1758419" length="2172"/> 
+<DataObject PhysicalName="Wjodtok1_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="63" name="W_得意先マスタ編集1" offset="1760592" length="2244"/> 
+<DataObject PhysicalName="Wjodtok2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="64" name="W_得意先マスタ編集2" offset="1762837" length="3748"/> 
+<DataObject PhysicalName="Wjodtos_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="65" name="W_得意先サブマスタZOOM" offset="1766586" length="4943"/> 
+<DataObject PhysicalName="Wjodtel_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="66" name="W_電話番号管理マスタ編集" offset="1771530" length="3134"/> 
+<DataObject PhysicalName="Wjodyakzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="67" name="W_役職マスタZOOM" offset="1774665" length="2226"/> 
+<DataObject PhysicalName="Wjodyak_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="68" name="W_役職マスタ編集" offset="1776892" length="2226"/> 
+<DataObject PhysicalName="Wjodtntzm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="69" name="W_担当者マスタZOOM" offset="1779119" length="2845"/> 
+<DataObject PhysicalName="Wjodtnt_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="70" name="W_担当者マスタ編集" offset="1781965" length="2841"/> 
+<DataObject PhysicalName="Wjodgdszm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="71" name="W_商品マスタZOOM" offset="1784807" length="2745"/> 
+<DataObject PhysicalName="Wjodgds_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="72" name="W_商品マスタ編集" offset="1787553" length="2229"/> 
+<DataObject PhysicalName="Wjodprczm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="73" name="W_商品単価マスタZOOM" offset="1789783" length="2751"/> 
+<DataObject PhysicalName="Wjodprc_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="74" name="W_商品単価マスタ編集" offset="1792535" length="2882"/> 
+<DataObject PhysicalName="Wjodcrt_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="75" name="W_特約代理店契約マスタ編集" offset="1795418" length="5236"/> 
+<DataObject PhysicalName="Wjodect_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="76" name="W_特約代理店例外定義マスタ編集" offset="1800655" length="4047"/> 
+<DataObject PhysicalName="Wtohitant_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="77" name="W_統廃合担当者ワーク" offset="1804703" length="3982"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="78" offset="1808686" length="341"/> 
+<DataObject PhysicalName="Wjodcdizm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="79" name="W_コード情報マスタZOOM" offset="1809028" length="2764"/> 
+<DataObject PhysicalName="Wjodcdi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="80" name="W_コード情報マスタ編集" offset="1811793" length="2764"/> 
+<DataObject PhysicalName="Wjodsai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="81" name="W_採点明細ZOOM" offset="1814558" length="3139"/> 
+<DataObject PhysicalName="Wjodcal_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="82" name="W_年間予定マスタ編集" offset="1817698" length="4414"/> 
+<DataObject PhysicalName="Wshohshu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="83" name="W_商品別発送集計ZOOM" offset="1822113" length="4366"/> 
+<DataObject PhysicalName="Wjodnym_sei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="84" name="W_入金・請求ZOOM" offset="1826480" length="7943"/> 
+<DataObject PhysicalName="&lt;6>_==ワーク(トラン)==" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="85" name="&lt;6> ==ワーク(トラン)==175～" offset="1834424" length="433"/> 
+<DataObject PhysicalName="WKEN_ALL_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="86" name="W_住所関連M取込用" offset="1834858" length="5508"/> 
+<DataObject PhysicalName="WKjojum1_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="87" name="W1_受明1･履歴表示用1" offset="1840367" length="5275"/> 
+<DataObject PhysicalName="WKjojum2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="88" name="W2_受明2･履歴表示用2" offset="1845643" length="3080"/> 
+<DataObject PhysicalName="WKjojum3_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="89" name="W3_受明3･画面入力用" offset="1848724" length="79135"/> 
+<DataObject PhysicalName="WKjohnpn_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="90" name="W_受明･返品入力用" offset="1927860" length="19808"/> 
+<DataObject PhysicalName="WKjoysnm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="91" name="W_受明･用紙のみ入力用" offset="1947669" length="15018"/> 
+<DataObject PhysicalName="WKjoyykh_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="92" name="W_受明･予約状況確認葉書用" offset="1962688" length="9056"/> 
+<DataObject PhysicalName="WKjosaisky_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="93" name="W_受明･再請求処理用" offset="1971745" length="19638"/> 
+<DataObject PhysicalName="WKnyuchk_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="94" name="W_入明･ﾁｪｯｸﾘｽﾄ用" offset="1991384" length="15691"/> 
+<DataObject PhysicalName="WKjokan1_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="95" name="W_受明･関係状況表示用1" offset="2007076" length="6787"/> 
+<DataObject PhysicalName="WKjokan2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="96" name="W_受明･関係状況表示用2" offset="2013864" length="5367"/> 
+<DataObject PhysicalName="WKjokan3_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="341" name="W_受明･関係状況表示用3" offset="2019232" length="4863"/> 
+<DataObject PhysicalName="Wnyukin_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="97" name="W_入金チェックリスト(代)" offset="2024096" length="9639"/> 
+<DataObject PhysicalName="Whenkin_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="98" name="W_返金チェックリスト" offset="2033736" length="9676"/> 
+<DataObject PhysicalName="Wmihaso_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="99" name="W_未発送リスト" offset="2043413" length="6302"/> 
+<DataObject PhysicalName="WKeigkng_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="100" name="W_営業D･金額印刷用" offset="2049716" length="13839"/> 
+<DataObject PhysicalName="WKeigbsu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="101" name="W_営業D･部数印刷用" offset="2063556" length="12307"/> 
+<DataObject PhysicalName="WKeigkingaku_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="102" name="W_営業D･金額印刷用" offset="2075864" length="22536"/> 
+<DataObject PhysicalName="Wsiharai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="103" name="W_ご入金のお願いﾜｰｸ" offset="2098401" length="12543"/> 
+<DataObject PhysicalName="Wseikyu_D_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="104" name="W_請求書(代)" offset="2110945" length="18755"/> 
+<DataObject PhysicalName="WKeijchu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="105" name="W_契約校からの受注連絡票" offset="2129701" length="14334"/> 
+<DataObject PhysicalName="WKbogai_list_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="106" name="W_簿外対象リスト印刷用" offset="2144036" length="12314"/> 
+<DataObject PhysicalName="Wzuiji_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="107" name="W_随時処理ﾘｽﾄｿｰﾄ用" offset="2156351" length="4272"/> 
+<DataObject PhysicalName="Wjumei_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="109" name="W_受注入力チェックリスト" offset="2160624" length="90318"/> 
+<DataObject PhysicalName="&lt;7>_===ワーク(一般)==" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="110" name="&lt;7> ===ワーク(一般)==200～" offset="2250943" length="430"/> 
+<DataObject PhysicalName="Wjodjum1_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="111" name="W_受注明細1(履歴)" offset="2251374" length="54240"/> 
+<DataObject PhysicalName="Wjodjum2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="112" name="W_受注明細2(入力)" offset="2305615" length="54240"/> 
+<DataObject PhysicalName="Wsaiten_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="113" name="W_採点受付入力" offset="2359856" length="31698"/> 
+<DataObject PhysicalName="WCD_jis_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="114" name="W_CD実数入力" offset="2391555" length="7125"/> 
+<DataObject PhysicalName="Wnyukin_g_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="115" name="W_入金入力(学校)" offset="2398681" length="23482"/> 
+<DataObject PhysicalName="Wnyukin_d_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="116" name="W_入金入力(代理店)" offset="2422164" length="23298"/> 
+<DataObject PhysicalName="Wseik_ken_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="117" name="W_入金入力(請求額)" offset="2445463" length="16612"/> 
+<DataObject PhysicalName="WS_Shuturyoku_sj_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="118" name="W_商品発送出力指示" offset="2462076" length="44090"/> 
+<DataObject PhysicalName="WK_Shuturyoku_sj_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="119" name="W_結果発送出力指示" offset="2506167" length="24306"/> 
+<DataObject PhysicalName="Wseik_rireki_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="120" name="W_請求書履歴表示" offset="2530474" length="6872"/> 
+<DataObject PhysicalName="Wmijodum_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="121" name="W_未発送受注情報" offset="2537347" length="12915"/> 
+<DataObject PhysicalName="WK_skekano_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="122" name="W_採点結果納品書" offset="2550263" length="12461"/> 
+<DataObject PhysicalName="Wseik_rireki1_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="123" name="W_請求書履歴表示1(受注No)" offset="2562725" length="3657"/> 
+<DataObject PhysicalName="Wseik_rireki2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="124" name="W_請求書履歴表示2(請求書No)" offset="2566383" length="3821"/> 
+<DataObject PhysicalName="WMnyuk_list_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="125" name="W_未入金リスト印刷用" offset="2570205" length="13357"/> 
+<DataObject PhysicalName="WK_sagawa_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="126" name="W_佐川発送対象ﾃﾞｰﾀ" offset="2583563" length="15070"/> 
+<DataObject PhysicalName="Wsaidtlist_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="127" name="W_採点ﾃﾞｰﾀﾘｽﾄ" offset="2598634" length="31264"/> 
+<DataObject PhysicalName="WK_henpin_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="128" name="W_自動返品明細ﾃﾞｰﾀ" offset="2629899" length="4153"/> 
+<DataObject PhysicalName="WK_hensum_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="129" name="W_自動返品集計ﾃﾞｰﾀ" offset="2634053" length="3969"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="130" offset="2638023" length="342"/> 
+<DataObject PhysicalName="Wmisaiko_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="131" name="W_未採点校検索" offset="2638366" length="16842"/> 
+<DataObject PhysicalName="Wcdtorikm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="132" name="W_ＣＤ取込ログ" offset="2655209" length="9600"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="133" offset="2664810" length="342"/> 
+<DataObject PhysicalName="%CNV%OLD_EIGY_DAT" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="134" name="CNV_旧ｼｽ営業データ" offset="2665153" length="17296"/> 
+<DataObject PhysicalName="%CNV%NEW_EIGY_DAT" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="135" name="CNV_新ｼｽ営業データ" offset="2682450" length="37976"/> 
+<DataObject PhysicalName="%CNV%SYO_HENK_MST" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="136" name="CNV_商品変換ﾏｽﾀ" offset="2720427" length="2380"/> 
+<DataObject PhysicalName="%CNV%jodgds_MST" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="137" name="CNV_商品マスタ" offset="2722808" length="65216"/> 
+<DataObject PhysicalName="Wmihonuke_dt_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="138" name="CNV_見本受付データ" offset="2788025" length="6586"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="139" offset="2794612" length="342"/> 
+<DataObject PhysicalName="---_作業エリア_--" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="140" name="--- 作業エリア --230～279" offset="2794955" length="419"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="141" name="======== 一時テーブル =======" offset="2795375" length="385"/> 
+<DataObject PhysicalName="Wyupackcsv_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="165" name="W_ゆうﾊﾟｯｸＣＳＶ出力" offset="2795761" length="25685"/> 
+<DataObject PhysicalName="Wyoyakusi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="166" name="W_予約状況確認はがき出力指示" offset="2821447" length="2575"/> 
+<DataObject PhysicalName="Wyoyakume_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="167" name="W_予約状況確認はがき出力明細" offset="2824023" length="11441"/> 
+<DataObject PhysicalName="Wnyukin_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="168" name="W_入金入力" offset="2835465" length="12828"/> 
+<DataObject PhysicalName="Wshtsi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="169" name="W_商品発送出力ﾒｲﾝﾌｧｲﾙ" offset="2848294" length="21838"/> 
+<DataObject PhysicalName="Wkhtsi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="170" name="W_結果発送出力ﾒｲﾝﾌｧｲﾙ" offset="2870133" length="15220"/> 
+<DataObject PhysicalName="Watena_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="171" name="W_宛名シール出力" offset="2885354" length="25734"/> 
+<DataObject PhysicalName="Wnifuda_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="172" name="W_荷札作成出力" offset="2911089" length="29315"/> 
+<DataObject PhysicalName="Wseikyu_tyo_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="173" name="W_請求書(直)出力" offset="2940405" length="16433"/> 
+<DataObject PhysicalName="Wnohncyo_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="349" name="W_納品書(直)出力" offset="2956839" length="16045"/> 
+<DataObject PhysicalName="Wnouhin_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="174" name="W_納品書(代)出力" offset="2972885" length="17075"/> 
+<DataObject PhysicalName="Wshirai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="175" name="W_商品発送依頼票出力" offset="2989961" length="16883"/> 
+<DataObject PhysicalName="Wkhirai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="176" name="W_結果発送依頼票出力" offset="3006845" length="18769"/> 
+<DataObject PhysicalName="Wjodcal_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="177" name="W_年間予定マスタ編集" offset="3025615" length="3964"/> 
+<DataObject PhysicalName="Wsaiteni_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="178" name="W_採点処理依頼用" offset="3029580" length="6842"/> 
+<DataObject PhysicalName="Wsaiirai.wak" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="179" name="W_採点依頼票" offset="3036423" length="15829"/> 
+<DataObject PhysicalName="Wtokkiji_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="180" name="W_特記事項" offset="3052253" length="9913"/> 
+<DataObject PhysicalName="Wsyouhin_syu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="181" name="W_商品集約" offset="3062167" length="2556"/> 
+<DataObject PhysicalName="WKjojum3_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="182" name="W3_受明3･画面入力用" offset="3064724" length="29672"/> 
+<DataObject PhysicalName="Wdousou_syu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="183" name="W_同送集約" offset="3094397" length="8029"/> 
+<DataObject PhysicalName="eigyode_sm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="184" name="W_全営業データ" offset="3102427" length="20252"/> 
+<DataObject PhysicalName="Wkousu_sm_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="185" name="W_営業_校数カウント" offset="3122680" length="5804"/> 
+<DataObject PhysicalName="Wmhirai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="186" name="W_見本発送依頼票出力" offset="3128485" length="16125"/> 
+<DataObject PhysicalName="Wjodsei_sai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="187" name="W_再請求_請求書関係ﾃｰﾌﾞﾙ" offset="3144611" length="4210"/> 
+<DataObject PhysicalName="Wshohchk_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="189" name="W_商品発送ﾁｪｯｸﾘｽﾄ" offset="3148822" length="20240"/> 
+<DataObject PhysicalName="Wjodcls_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="190" name="W_ｸﾗｽ別梱包内訳ﾜｰｸ(入力用)" offset="3169063" length="19709"/> 
+<DataObject PhysicalName="Wclsknp_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="191" name="W_ｸﾗｽ別梱包シール" offset="3188773" length="16202"/> 
+<DataObject PhysicalName="Wmisiyohen_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="525" name="W_未使用分返却票(代)出力" offset="3204976" length="15674"/> 
+<DataObject PhysicalName="WCrentok_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="526" name="W_ｸﾘｰﾆﾝｸﾞ対象得意先ﾜｰｸ★" offset="3220651" length="3834"/> 
+<DataObject PhysicalName="Wautoretn_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="527" name="W_自動返品リスト用" offset="3224486" length="18143"/> 
+<DataObject PhysicalName="WCrentant_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="528" name="W_ｸﾘｰﾆﾝｸﾞ対象担当者ﾜｰｸ★" offset="3242630" length="5144"/> 
+<DataObject PhysicalName="WCrensyoh_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="529" name="W_ｸﾘｰﾆﾝｸﾞ対象商品ﾜｰｸ★" offset="3247775" length="3254"/> 
+<DataObject PhysicalName="Wjodtok_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="192" name="W_得意先ﾏｽﾀ(得意先取込用)" offset="3251030" length="16969"/> 
+<DataObject PhysicalName="Wjodtel_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="193" name="W_電話番号管理ﾏｽﾀ(得意先取込用)" offset="3268000" length="8002"/> 
+<DataObject PhysicalName="Wjodnym_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="194" name="W_入金明細|jodnym" offset="3276003" length="30623"/> 
+<DataObject PhysicalName="Wjodjum_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="195" name="W_受注明細|jodjum" offset="3306627" length="70918"/> 
+<DataObject PhysicalName="Wjodsam_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="196" name="W_採点明細|jodsam" offset="3377546" length="39539"/> 
+<DataObject PhysicalName="eigyode5_8_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="197" name="W_全営業(5/8%帳票)" offset="3417086" length="23541"/> 
+<DataObject PhysicalName="Wjodjum_dbg" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="198" name="W_受注明細|jodjum(3年削除)" offset="3440628" length="71004"/> 
+<DataObject PhysicalName="Wjodsam_dbg" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="199" name="W_採点明細|jodsam(3年削除)" offset="3511633" length="39551"/> 
+<DataObject PhysicalName="Wjodtksk_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="200" name="W_得意先ﾏｽﾀ(市区郡統廃合用)" offset="3551185" length="12681"/> 
+<DataObject PhysicalName="-----------------------------" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="201" name="-----------------------------" offset="3563867" length="424"/> 
+<DataObject PhysicalName="Wgakrire_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="205" name="W_学校関係状況履歴ﾜｰｸ" offset="3564292" length="9608"/> 
+<DataObject PhysicalName="Wjodgjh_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="304" name="W_学校情報ﾜｰｸ" offset="3573901" length="18588"/> 
+<DataObject PhysicalName="Wjodghr_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="305" name="W_学校訪問履歴ﾜｰｸ" offset="3592490" length="10204"/> 
+<DataObject PhysicalName="Wjpdjum_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="306" name="W_学校訪問履歴印刷ﾜｰｸ" offset="3602695" length="10967"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="307" offset="3613663" length="406"/> 
+<DataObject PhysicalName="Wmihonju_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="308" name="W_見本ﾃﾞｰﾀ取込用ﾜｰｸ" offset="3614070" length="10430"/> 
+<DataObject PhysicalName="Wsisekyukei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="309" name="W_再請求合計印字用ﾜｰｸ" offset="3624501" length="2941"/> 
+<DataObject PhysicalName="WK5nendel_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="563" name="W_5年ﾃﾞｰﾀ削除(入金完了)ﾜｰｸ" offset="3627443" length="15713"/> 
+<DataObject PhysicalName="WK5delmi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="312" name="W_5年ﾃﾞｰﾀ削除(未入金)ﾜｰｸ" offset="3643157" length="15709"/> 
+<DataObject PhysicalName="Whandainen_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="311" name="W_販促代理店年度更新ﾜｰｸ" offset="3658867" length="2488"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="313" offset="3661356" length="406"/> 
+<DataObject PhysicalName="==_情報関連ワーク_==" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="237" name="== 情報関連ワーク ==　285～" offset="3661763" length="493"/> 
+<DataObject PhysicalName="jodrts_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="238" name="W_権限設定ﾜｰｸ" offset="3662257" length="2400"/> 
+<DataObject PhysicalName="witemsel_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="512" name="DM商品複数選択ﾜｰｸ" offset="3664658" length="2904"/> 
+<DataObject PhysicalName="wshohingun_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="325" name="DM商品群複数選択ﾜｰｸ" offset="3667563" length="3265"/> 
+<DataObject PhysicalName="Wjodattx" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="278" name="▲DM用宛名抽出ﾜｰｸ(先生)" offset="3670829" length="4133"/> 
+<DataObject PhysicalName="Wjodgck" Resident="N" UniqueISNConvState="12" data_source="Work" id="327" name="DM学校抽出管理ﾜｰｸ(★)" offset="3674963" length="35864"/> 
+<DataObject PhysicalName="Wjodgcw" Resident="N" UniqueISNConvState="12" data_source="Work" id="347" name="DM学校抽出ﾜｰｸ" offset="3710828" length="17721"/> 
+<DataObject PhysicalName="Wjodats" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="276" name="▲DM宛名抽出商品ﾜｰｸ" offset="3728550" length="14493"/> 
+<DataObject PhysicalName="Wjodatt" Resident="N" UniqueISNConvState="12" data_source="Work" id="290" name="DM宛名抽出ﾜｰｸ" offset="3743044" length="12575"/> 
+<DataObject PhysicalName="wprshugaku_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="326" name="PR受注状況同日比較集計ﾜｰｸ(学校)" offset="3755620" length="2954"/> 
+<DataObject PhysicalName="Wjodkat" Resident="N" UniqueISNConvState="12" data_source="Work" id="280" name="DM活用状況印刷ﾜｰｸ" offset="3758575" length="11405"/> 
+<DataObject PhysicalName="wprsatubusu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="281" name="PR刷部数用ﾃﾞｰﾀﾜｰｸ" offset="3769981" length="4889"/> 
+<DataObject PhysicalName="wpr3keizoku_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="279" name="PR3年継続ﾃﾞｰﾀﾜｰｸ" offset="3774871" length="7310"/> 
+<DataObject PhysicalName="wzokusei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="284" name="PR属性分析ﾜｰｸ *" offset="3782182" length="11571"/> 
+<DataObject PhysicalName="wprmihon_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="285" name="PR見本追求ﾘｽﾄﾜｰｸ" offset="3793754" length="6431"/> 
+<DataObject PhysicalName="wprbunseki_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="289" name="PR分析用ﾃﾞｰﾀﾜｰｸ *" offset="3800186" length="6051"/> 
+<DataObject PhysicalName="wprkokyaku_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="286" name="PR有力顧客一覧" offset="3806238" length="4846"/> 
+<DataObject PhysicalName="wprshukei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="283" name="PR受注状況同日比較集計ﾜｰｸ" offset="3811085" length="6126"/> 
+<DataObject PhysicalName="wprhikaku_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="282" name="PR受注状況同日比較ﾜｰｸ" offset="3817212" length="9858"/> 
+<DataObject PhysicalName="wjoddcj" Resident="N" UniqueISNConvState="12" data_source="Work" id="287" name="DM学校抽出条件定義ﾜｰｸ" offset="3827071" length="39885"/> 
+<DataObject PhysicalName="wjodacj" Resident="N" UniqueISNConvState="12" data_source="Work" id="288" name="DM宛名抽出条件定義ﾜｰｸ" offset="3866957" length="40785"/> 
+<DataObject PhysicalName="wjodprf" Resident="N" UniqueISNConvState="12" data_source="Work" id="291" name="DM印刷ﾌｫｰﾑ定義ﾜｰｸ" offset="3907743" length="15243"/> 
+<DataObject PhysicalName="wprsaiten_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="292" name="PR商品別受注採点状況一覧ﾜｰｸ" offset="3922987" length="13016"/> 
+<DataObject PhysicalName="wjodsel" Resident="N" UniqueISNConvState="12" data_source="Work" id="293" name="DM複数選択ﾜｰｸ" offset="3936004" length="2641"/> 
+<DataObject PhysicalName="wprjisseki_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="294" name="PR当期前期事業実績累計ﾜｰｸ" offset="3938646" length="10419"/> 
+<DataObject PhysicalName="wprdairi_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="295" name="PR代理店別関係状況ﾜｰｸ" offset="3949066" length="11572"/> 
+<DataObject PhysicalName="wpreigyo_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="296" name="PR月次単月累計営業状況比較ﾜｰｸ" offset="3960639" length="10487"/> 
+<DataObject PhysicalName="wprnekkei_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="297" name="PR日計表ﾜｰｸ" offset="3971127" length="15412"/> 
+<DataObject PhysicalName="wpruriage_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="298" name="PR累計市場別分野別売上比較表ﾜｰｸ" offset="3986540" length="9953"/> 
+<DataObject PhysicalName="wprshohin_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="299" name="PR商品群別事業実績累計ﾜｰｸ *" offset="3996494" length="5810"/> 
+<DataObject PhysicalName="wnkeiitem_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="530" name="PR日計表商品ﾜｰｸ" offset="4002305" length="2916"/> 
+<DataObject PhysicalName="wprkoksu_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="531" name="PR個口数集計ﾜｰｸ" offset="4005222" length="6975"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="532" offset="4012198" length="406"/> 
+<DataObject PhysicalName="wdaijgyoki_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="564" name="PR代理店事業区分別事業期実績ﾜｰｸ" offset="4012605" length="9954"/> 
+<DataObject PhysicalName="wprjisskko_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="534" name="PR当期前期事業実績校数ﾜｰｸ" offset="4022560" length="3529"/> 
+<DataObject PhysicalName="WS_Shuturyoku_sj_BAK_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="535" name="W_商品発送出力指示＿一時退避" offset="4026090" length="41867"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="536" offset="4067958" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="537" offset="4068365" length="406"/> 
+<DataObject PhysicalName="wjoddcjpre" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="538" name="DM学校抽出条件定義ﾜｰｸ(PRE)" offset="4068772" length="41890"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="539" offset="4110663" length="406"/> 
+<DataObject PhysicalName="=== 新ｼｽﾃﾑへのﾃﾞｰﾀ移行用(旧ﾌｫｰﾏｯﾄ) ===" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="206" name="===　ｺﾝﾊﾞｰﾄ用DB === 325～355" offset="4111070" length="482"/> 
+<DataObject PhysicalName="jodtdf" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="207" name="old_都道府県マスタ|jodtdf" offset="4111553" length="7853"/> 
+<DataObject PhysicalName="jodskg" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="208" name="old_市区郡マスタ|jodskg" offset="4119407" length="11874"/> 
+<DataObject PhysicalName="jodsgt" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="209" name="old_佐川急便営業店マスタ|jodsgt" offset="4131282" length="6667"/> 
+<DataObject PhysicalName="jodcom" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="210" name="old_会社マスタ|jodcom" offset="4137950" length="21849"/> 
+<DataObject PhysicalName="jodemp" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="211" name="old_社員マスタ|jodemp" offset="4159800" length="8047"/> 
+<DataObject PhysicalName="jodtok" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="212" name="old_得意先マスタ|jodtok" offset="4167848" length="17817"/> 
+<DataObject PhysicalName="jodtel" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="213" name="old_電話番号管理マスタ|jodtel" offset="4185666" length="8386"/> 
+<DataObject PhysicalName="jodtnt" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="214" name="old_担当者マスタ|jodtnt" offset="4194053" length="9056"/> 
+<DataObject PhysicalName="jodcal" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="215" name="old_年間予定マスタ|jodcal" offset="4203110" length="7451"/> 
+<DataObject PhysicalName="jodyak" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="216" name="old_所属役職マスタ|jodyak" offset="4210562" length="6794"/> 
+<DataObject PhysicalName="jodgds" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="217" name="old_商品マスタ|jodgds" offset="4217357" length="41876"/> 
+<DataObject PhysicalName="jodhzt" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="218" name="old_商品在庫・単価マスタ|jodhzt" offset="4259234" length="9913"/> 
+<DataObject PhysicalName="jodcrt" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="219" name="old_特約代理店契約マスタ|jodcrt" offset="4269148" length="9769"/> 
+<DataObject PhysicalName="jodect" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="220" name="old_特約代理店例外定義|jodect" offset="4278918" length="8699"/> 
+<DataObject PhysicalName="jodgdc" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="221" name="old_商品管理マスタ|jodgdc" offset="4287618" length="8681"/> 
+<DataObject PhysicalName="jodcdc" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="222" name="old_コード管理マスタ|jodcdc" offset="4296300" length="8006"/> 
+<DataObject PhysicalName="jodcdi" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="223" name="old_コード情報マスタ|jodcdi" offset="4304307" length="7433"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="224" offset="4311741" length="342"/> 
+<DataObject PhysicalName="jodgsb" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="225" name="old_商品サブマスタ|jodgsb" offset="4312084" length="6880"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="226" offset="4318965" length="406"/> 
+<DataObject PhysicalName="jodjum" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="227" name="old_受注明細|jodjum" offset="4319372" length="73358"/> 
+<DataObject PhysicalName="jodsei" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="228" name="old_請求書関係テーブル|jodsei" offset="4392731" length="15779"/> 
+<DataObject PhysicalName="jodsam" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="229" name="old_採点明細|jodsam" offset="4408511" length="40641"/> 
+<DataObject PhysicalName="jodnym" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="230" name="old_入金明細|jodnym" offset="4449153" length="31297"/> 
+<DataObject PhysicalName="jodeig" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="231" name="old_営業データ|jodeig" offset="4480451" length="38784"/> 
+<DataObject PhysicalName="jodjus" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="232" name="old_受注伝票No採番TBL|jodjus" offset="4519236" length="7570"/> 
+<DataObject PhysicalName="joddou" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="233" name="old_同送番号採番テーブル|joddou" offset="4526807" length="6204"/> 
+<DataObject PhysicalName="jodsno" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="234" name="old_採点受付No管理TBL|jodsno" offset="4533012" length="7109"/> 
+<DataObject PhysicalName="jodhno" Resident="N" UniqueISNConvState="12" data_source="jitsuOLD" id="235" name="old_発送依頼No管理TBL|jodhno" offset="4540122" length="9006"/> 
+<DataObject PhysicalName="=======================================" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="236" name="===　ｺﾝﾊﾞｰﾄ用DB ===" offset="4549129" length="438"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="239" offset="4549568" length="406"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="240" offset="4549975" length="406"/> 
+<DataObject PhysicalName="TEST_DB" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="241" name="TEST_DB(jitsumu)" offset="4550382" length="3758"/> 
+<DataObject PhysicalName="TEST_AAA" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="242" name="TEST_AAA(dbo)" offset="4554141" length="4460"/> 
+<DataObject PhysicalName="TEST_PVDB" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="243" name="TEST_PVDB" offset="4558602" length="448"/> 
+<DataObject PhysicalName="TEST" Resident="N" UniqueISNConvState="12" data_source="jitsumu access" id="346" name="TEST" offset="4559051" length="2749"/> 
+<DataObject PhysicalName="部品区分" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="370" name="部品区分" offset="4561801" length="2951"/> 
+<DataObject PhysicalName="wgrpck_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="371" name="group" offset="4564753" length="3186"/> 
+<DataObject PhysicalName="nakamura" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="372" name="nakamura test" offset="4567940" length="4588"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="373" offset="4572529" length="406"/> 
+<DataObject PhysicalName="==== F366 実務教育====" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="375" name="====　商品管理　====" offset="4572936" length="482"/> 
+<DataObject PhysicalName="CMESS" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="517" name="■CMESS_ﾒﾆｭｰ制御ﾏｽﾀ" offset="4573419" length="7669"/> 
+<DataObject PhysicalName="ZAIID" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="388" name="■ZAIID_在庫伝票ID管理ﾌｧｲﾙ" offset="4581089" length="11720"/> 
+<DataObject PhysicalName="SVREQ" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="374" name="■ﾘｸｴｽﾄｷｭｰ" offset="4592810" length="8134"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="438" offset="4600945" length="406"/> 
+<DataObject PhysicalName="MPRD2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="404" name="■MPRD2_部品ﾏｽﾀ" offset="4601352" length="11054"/> 
+<DataObject PhysicalName="jodsbk" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="315" name="■商品部品関係マスタ|jodsbk" offset="4612407" length="13650"/> 
+<DataObject PhysicalName="MSPLR" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="407" name="■MSPLR_発注先ﾏｽﾀ" offset="4626058" length="11550"/> 
+<DataObject PhysicalName="MDPLR" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="505" name="■MSPLR_出庫先ﾏｽﾀ" offset="4637609" length="11553"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="555" offset="4649163" length="406"/> 
+<DataObject PhysicalName="DREC2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="518" name="■DREC2_入庫ﾃﾞｰﾀ(年度対応)" offset="4649570" length="22891"/> 
+<DataObject PhysicalName="DPIC2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="519" name="■DPIC2_出庫ﾃﾞｰﾀ(年度対応)" offset="4672462" length="23328"/> 
+<DataObject PhysicalName="RCOU2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="520" name="■RCOU2_在庫ﾃﾞｰﾀ(年度対応)" offset="4695791" length="31782"/> 
+<DataObject PhysicalName="ZUNCD" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="442" name="■ZUICD_統合商品ﾃｰﾌﾞﾙ" offset="4727574" length="10731"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="551" offset="4738306" length="406"/> 
+<DataObject PhysicalName="NPIC2" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="547" name="■NPIC2_出庫ﾃﾞｰﾀ(保守用)" offset="4738713" length="19554"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="560" offset="4758268" length="406"/> 
+<DataObject PhysicalName="-----_tempﾌｧｲﾙ_-----" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="552" name="----- tempﾌｧｲﾙ -----" offset="4758675" length="486"/> 
+<DataObject PhysicalName="TODCD" Resident="N" UniqueISNConvState="12" data_source="Memory" id="50" name="■TODCD_ｺｰﾄﾞ情報Temp" offset="4759162" length="5996"/> 
+<DataObject PhysicalName="TINOUT" Resident="N" UniqueISNConvState="12" data_source="Memory" id="507" name="■TRECV_入出庫Temp" offset="4765159" length="24133"/> 
+<DataObject PhysicalName="TCOU2" Resident="N" UniqueISNConvState="12" data_source="Memory" id="540" name="■TCOU2_在庫ﾃﾞｰﾀTemp" offset="4789293" length="32348"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="556" offset="4821642" length="406"/> 
+<DataObject PhysicalName="-----　ﾜｰｸﾌｧｲﾙ_-----" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="557" name="-----　ﾜｰｸﾌｧｲﾙ -----" offset="4822049" length="500"/> 
+<DataObject PhysicalName="WMPRB_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="435" name="■WMPRB_部品ﾏｽﾀﾜｰｸ" offset="4822550" length="11700"/> 
+<DataObject PhysicalName="WLGTB_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="511" name="■WLGTB_発注/出庫先ﾏｽﾀﾜｰｸ" offset="4834251" length="12647"/> 
+<DataObject PhysicalName="WDSBB_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="506" name="■WDSBB_商品部品関係ﾜｰｸ" offset="4846899" length="14460"/> 
+<DataObject PhysicalName="WINOUTC_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="473" name="■WRECV_入出庫ﾜｰｸ" offset="4861360" length="24313"/> 
+<DataObject PhysicalName="WECOUTD2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="543" name="■WCOUT_在庫ﾜｰｸﾌｧｲﾙ(1A)" offset="4885674" length="37965"/> 
+<DataObject PhysicalName="WECOUTD2B_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="589" name="■WCOUT_在庫ﾜｰｸﾌｧｲﾙ(1B)" offset="4923640" length="37371"/> 
+<DataObject PhysicalName="WCOU2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="542" name="■WCOU2_在庫ﾜｰｸﾌｧｲﾙ(2)" offset="4961012" length="37268"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="559" offset="4998281" length="406"/> 
+<DataObject PhysicalName="WDELV_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="436" name="■WDELV_出庫状況ﾜｰｸ" offset="4998688" length="30486"/> 
+<DataObject PhysicalName="NPIC2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="549" name="■ﾀﾞﾌﾞﾘﾁｪｯｸﾜｰｸ" offset="5029175" length="18816"/> 
+<DataObject PhysicalName="XXX2_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="553" name="WXXX2_在庫数同期ﾜｰｸ" offset="5047992" length="5539"/> 
+<DataObject PhysicalName="RCU2_BAK" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="545" name="▼RCOU2_在庫ﾃﾞｰﾀ(2/28)" offset="5053532" length="31872"/> 
+<DataObject PhysicalName="WSAICDGT_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="546" name="WSIGT_採点商品CD取込ﾜｰｸ" offset="5085405" length="1417"/> 
+<DataObject Resident="N" UniqueISNConvState="12" data_source="Default Database" id="558" offset="5086823" length="406"/> 
+<DataObject PhysicalName="Wsaiirai_wak" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="569" name="W_採点依頼票" offset="5087230" length="16749"/> 
+<DataObject PhysicalName="WKjohnpn_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="570" name="W_受明･返品入力用" offset="5103980" length="19809"/> 
+<DataObject PhysicalName="Wjumei_L_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="571" name="W_受注入力チェックリスト" offset="5123790" length="90318"/> 
+<DataObject PhysicalName="Wshirai_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="572" name="W_商品発送依頼票出力" offset="5214109" length="16883"/> 
+<DataObject PhysicalName="DRECV" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="418" name="(旧)DRECV_入庫ﾃﾞｰﾀ" offset="5230993" length="21079"/> 
+<DataObject PhysicalName="DPICK" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="440" name="(旧)DPICK_出庫ﾃﾞｰﾀ" offset="5252073" length="20326"/> 
+<DataObject PhysicalName="RECOUT" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="434" name="(旧)RCOUT_在庫ﾃﾞｰﾀ" offset="5272400" length="26425"/> 
+<DataObject PhysicalName="MMPRD" Resident="N" UniqueISNConvState="12" data_source="jitsumu" id="510" name="(旧)MMPRD_部品ﾏｽﾀ-ｺﾝﾊﾞｰﾄ前" offset="5298826" length="11114"/> 
+<DataObject PhysicalName="TECOUT" Resident="N" UniqueISNConvState="12" data_source="Memory" id="513" name="(旧)TCOUT_在庫TMPﾌｧｲﾙ" offset="5309941" length="39650"/> 
+<DataObject PhysicalName="WINOUT3_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="522" name="(旧)WRECV_入出庫ﾜｰｸ3(年度切替用" offset="5349592" length="23242"/> 
+<DataObject PhysicalName="WECOUTD_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="379" name="(旧)WCOUT_在庫ﾜｰｸﾌｧｲﾙ" offset="5372835" length="36557"/> 
+<DataObject PhysicalName="WCOU3_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="575" name="■WCOU3_部品在庫一覧ﾜｰｸ" offset="5409393" length="8735"/> 
+<DataObject PhysicalName="Wsagawa_okurijo_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="580" name="W_佐川急便送状検索ﾜｰｸ" offset="5418129" length="36865"/> 
+<DataObject PhysicalName="Wdaijikieijsk_wrk" Resident="N" UniqueISNConvState="12" data_source="Default Database" id="583" name="W_代理店事業期別営業実績ﾜｰｸ" offset="5454995" length="19881"/> 
+<DataObject PhysicalName="jodjum_OLD2" Resident="N" UniqueISNConvState="12" data_source="JITSUMU" id="587" name="OLD2_受注明細|jodjum" offset="5474877" length="98707"/>  </DataObjects>
+ </DataSourceRepository>
+ <LastModified val="31247769163599600"/>  </Application>
